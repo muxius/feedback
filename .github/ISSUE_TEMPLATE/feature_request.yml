@@ -1,0 +1,30 @@
+name: Feature Request
+description: Suggest a workflow improvement or new AI CLI integration
+title: "[Feature]: "
+labels: ["enhancement"]
+body:
+  - type: dropdown
+    id: target
+    attributes:
+      label: Target Platform
+      options:
+        - macOS + Mobile (Cross-End)
+        - macOS Desktop Cockpit
+        - iOS / Android Companion
+        - AI CLI Hooks & Alerts
+    validations:
+      required: true
+  - type: textarea
+    id: problem
+    attributes:
+      label: Problem or Workflow Bottleneck
+      placeholder: "What friction are you hitting in your daily AI coding / terminal workflow?"
+    validations:
+      required: true
+  - type: textarea
+    id: proposal
+    attributes:
+      label: Proposed Solution
+      placeholder: "How would you like Muxius to handle this?"
+    validations:
+      required: true
