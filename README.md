@@ -9,7 +9,8 @@ Welcome to the official issue tracker and feature request board for **[Muxius](h
 - **Website**: https://muxius.com
 - **Downloads & Checksums**: https://muxius.com/downloads
 - **macOS Homebrew Install**: `brew tap muxius/tap && brew install --cask muxius`
-- **iOS App Store**: https://apps.apple.com/app/id6840548481
+- **Official Homebrew Tap**: https://github.com/muxius/homebrew-tap
+- **iOS App Store**: https://apps.apple.com/us/app/muxius/id6840548481
 - **Quick Start & Security Docs**: https://muxius.com/docs
 - **Engineering Guides**: https://muxius.com/guides
 
@@ -35,3 +36,4 @@ Please **do not** post account credentials, Recovery Keys (`MRG-RK-*`), billing 
 - [How to Get Push, Telegram, Slack & Webhook Alerts When Claude Code Pauses for Approval](https://muxius.com/guides/claude-code-waiting-approval-notifications-telegram-slack)
 - [Run Multiple Claude Code & Codex Sessions in Parallel Without Git Worktree Disk Bloat](https://muxius.com/guides/parallel-ai-coding-agents-tmux-without-git-worktrees)
 - [How to Monitor Overnight Remote GPU & LLM Training over SSH ControlMaster from iPhone](https://muxius.com/guides/monitor-overnight-gpu-training-ssh-from-iphone)
+- [Single-Vendor Remote Control vs Multi-Agent Local macOS tmux Cockpit](https://muxius.com/guides/single-vendor-remote-control-vs-multi-agent-local-tmux)
